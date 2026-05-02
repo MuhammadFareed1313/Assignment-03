@@ -1,0 +1,57 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+   background-color: lightgoldenrodyellow;
+    min-height: 100vh;
+   border: 15px solid black;
+}
+
+.content{
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.topsection{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.topsection h4{
+    align-items: end;
+}
+
+.image-container{
+    border: 50%;
+    overflow: hidden;
+}
+.image-container{
+    width: 300;
+    height: 350;
+   
+}
+.topsection h1{
+    font-size: 50px;
+    font-weight: bold;
+    
+}
+.topsection h4{
+    font-size: 20px;
+    align-items: end;
+    
+}
+.biographies ul {
+    margin-left: 50px;
+
+}
+.biographies li{
+    margin-bottom: 10px;
+}
+
+.lastsection h4 {
+
+    text-align:end;
+}
